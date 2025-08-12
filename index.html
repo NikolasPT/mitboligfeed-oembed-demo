@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>mitboligfeed • oEmbed demo</title>
+  <style>
+    body { font: 16px/1.5 system-ui, sans-serif; margin: 2rem; max-width: 720px }
+    .card { border: 1px solid #e5e7eb; border-radius: 12px; padding: 1rem }
+    h1 { margin-top: 0 }
+    .hint { color: #6b7280; font-size: 0.925rem }
+  </style>
+</head>
+<body>
+  <h1>oEmbed Demo (Meta oEmbed Read)</h1>
+  <p class="hint">
+    This page renders embed HTML returned by Meta’s oEmbed endpoint and includes the SDK script once.
+  </p>
+
+  <!-- Meta SDK (required to render the embed HTML) -->
+  <div id="fb-root"></div>
+  <script async defer crossorigin="anonymous"
+          src="https://connect.facebook.net/en_US/sdk.js#xfbml=1"></script>
+
+  <div class="card">
+    <h2>Facebook Page embed</h2>
+    <!-- This HTML was returned by /oembed_page for https://www.facebook.com/facebook -->
+    <div class="fb-page"
+         data-href="https://www.facebook.com/facebook"
+         data-small-header=""
+         data-adapt-container-width="1"
+         data-hide-cover=""
+         data-show-facepile="1"
+         data-show-posts="1">
+      <blockquote cite="https://www.facebook.com/facebook" class="fb-xfbml-parse-ignore">
+        <a href="https://www.facebook.com/facebook">Facebook</a>
+      </blockquote>
+    </div>
+  </div>
+
+  <p class="hint">
+    Reviewer note: We will use the same flow for Instagram posts/reels after oEmbed Read is approved.
+  </p>
+</body>
+</html>
